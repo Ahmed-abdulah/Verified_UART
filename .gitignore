@@ -1,0 +1,52 @@
+# QuestaSim / ModelSim
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vstf
+*.mti
+*.cr.mti
+*.mpf
+modelsim.ini
+wlft*
+*.qdb
+*.qpg
+*.qtl
+
+# Icarus Verilog
+*.vvp
+sim
+a.out
+
+# Waveforms
+*.vcd
+*.fst
+*.ghw
+*.lxt
+*.lxt2
+
+# Vivado / xsim
+xsim.dir/
+.Xil/
+*.jou
+*.pb
+*.str
+*.backup.jou
+*.backup.log
+webtalk*
+xelab.log
+xvlog.log
+xsim.log
+
+# Misc / scratch logs
+*.tmp
+logs/errors.log
+
+# OS / Editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~

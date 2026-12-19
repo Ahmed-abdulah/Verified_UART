@@ -1,0 +1,361 @@
+Reading pref.tcl
+
+# 2021.1
+
+# vsim -c -do "run -all; quit" work.top 
+# Start time: 08:04:03 on Dec 19,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt2
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.uart_if(fast)
+# Loading work.uart_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# run -all
+# [390] gen data_in=0xb4 wr_en=1
+# [390] gen data_in=0x00 wr_en=1
+# [390] gen data_in=0xd9 wr_en=1
+# [390] gen data_in=0xde wr_en=1
+# [390] gen data_in=0xc7 wr_en=1
+# [390] gen data_in=0xf9 wr_en=1
+# [390] gen data_in=0x95 wr_en=1
+# [390] gen data_in=0xec wr_en=1
+# [390] gen data_in=0x90 wr_en=1
+# [390] gen data_in=0x3c wr_en=1
+# [390] gen data_in=0x53 wr_en=0
+# [390] gen data_in=0x91 wr_en=1
+# [390] gen data_in=0x62 wr_en=1
+# [390] gen data_in=0x7c wr_en=1
+# [390] gen data_in=0xf0 wr_en=1
+# [390] gen data_in=0xff wr_en=0
+# [390] gen data_in=0x44 wr_en=1
+# [390] gen data_in=0x18 wr_en=0
+# [390] gen data_in=0xef wr_en=1
+# [390] gen data_in=0x78 wr_en=1
+# [390] gen data_in=0x9a wr_en=1
+# [390] gen data_in=0x05 wr_en=1
+# [390] gen data_in=0x0f wr_en=1
+# [390] gen data_in=0x00 wr_en=1
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0x9e wr_en=0
+# [390] gen data_in=0x00 wr_en=0
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0x00 wr_en=0
+# [390] gen data_in=0x24 wr_en=1
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0x24 wr_en=1
+# [390] gen data_in=0xbe wr_en=0
+# [390] gen data_in=0x5d wr_en=1
+# [390] gen data_in=0x86 wr_en=1
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0x5e wr_en=0
+# [390] gen data_in=0x0a wr_en=1
+# [390] gen data_in=0x8f wr_en=1
+# [390] gen data_in=0x13 wr_en=0
+# [390] gen data_in=0x80 wr_en=1
+# [390] gen data_in=0x94 wr_en=1
+# [390] gen data_in=0x86 wr_en=1
+# [390] gen data_in=0xb7 wr_en=1
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0xcb wr_en=1
+# [390] gen data_in=0x42 wr_en=1
+# [390] gen data_in=0x01 wr_en=1
+# [390] gen data_in=0x2f wr_en=1
+# [390] gen data_in=0xc8 wr_en=1
+# [390] gen data_in=0x6c wr_en=1
+# [390] gen data_in=0xa5 wr_en=1
+# [390] gen data_in=0x9a wr_en=1
+# [390] gen data_in=0x00 wr_en=1
+# [390] gen data_in=0x1c wr_en=0
+# [390] gen data_in=0x66 wr_en=1
+# [390] gen data_in=0x13 wr_en=1
+# [390] gen data_in=0x20 wr_en=1
+# [390] gen data_in=0xa9 wr_en=1
+# [390] gen data_in=0xe4 wr_en=1
+# [390] gen data_in=0xff wr_en=0
+# [390] gen data_in=0x65 wr_en=1
+# [390] gen data_in=0x00 wr_en=1
+# [390] gen data_in=0x00 wr_en=1
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0x94 wr_en=1
+# [390] gen data_in=0x21 wr_en=1
+# [390] gen data_in=0x0d wr_en=0
+# [390] gen data_in=0xdc wr_en=0
+# [390] gen data_in=0x56 wr_en=0
+# [390] gen data_in=0xe4 wr_en=1
+# [390] gen data_in=0x98 wr_en=0
+# [390] gen data_in=0xc1 wr_en=1
+# [390] gen data_in=0x82 wr_en=0
+# [390] gen data_in=0xb2 wr_en=1
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0x0f wr_en=1
+# [390] gen data_in=0xaa wr_en=1
+# [390] gen data_in=0xe8 wr_en=1
+# [390] gen data_in=0x1d wr_en=1
+# [390] gen data_in=0x00 wr_en=0
+# [390] gen data_in=0x7e wr_en=1
+# [390] gen data_in=0xdd wr_en=0
+# [390] gen data_in=0xd1 wr_en=1
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0xa5 wr_en=1
+# [390] gen data_in=0xa2 wr_en=1
+# [390] gen data_in=0xe3 wr_en=1
+# [390] gen data_in=0x82 wr_en=1
+# [390] gen data_in=0x18 wr_en=1
+# [390] gen data_in=0x8a wr_en=0
+# [390] gen data_in=0x9c wr_en=1
+# [390] gen data_in=0xff wr_en=1
+# [390] gen data_in=0xf0 wr_en=0
+# [390] gen data_in=0xab wr_en=0
+# [390] gen data_in=0x49 wr_en=1
+# [390] gen data_in=0x16 wr_en=0
+# [390] gen data_in=0x4f wr_en=0
+# [390] gen data_in=0x00 wr_en=0
+# [390] gen data_in=0xb8 wr_en=1
+# [MON] IN  : b4
+# [MON] OUT  : b4
+# [SB] PASS: expected 0xb4, got 0xb4
+# [MON] IN  : 00
+# [MON] OUT  : 00
+# [SB] PASS: expected 0x00, got 0x00
+# [MON] IN  : d9
+# [MON] OUT  : d9
+# [SB] PASS: expected 0xd9, got 0xd9
+# [MON] IN  : de
+# [MON] OUT  : de
+# [SB] PASS: expected 0xde, got 0xde
+# [MON] IN  : c7
+# [MON] OUT  : c7
+# [SB] PASS: expected 0xc7, got 0xc7
+# [MON] IN  : f9
+# [MON] OUT  : f9
+# [SB] PASS: expected 0xf9, got 0xf9
+# [MON] IN  : 95
+# [MON] OUT  : 95
+# [SB] PASS: expected 0x95, got 0x95
+# [MON] IN  : ec
+# [MON] OUT  : ec
+# [SB] PASS: expected 0xec, got 0xec
+# [MON] IN  : 90
+# [MON] OUT  : 90
+# [SB] PASS: expected 0x90, got 0x90
+# [MON] IN  : 3c
+# [MON] OUT  : 3c
+# [SB] PASS: expected 0x3c, got 0x3c
+# [MON] IN  : 91
+# [MON] OUT  : 91
+# [SB] PASS: expected 0x91, got 0x91
+# [MON] IN  : 62
+# [MON] OUT  : 62
+# [SB] PASS: expected 0x62, got 0x62
+# [MON] IN  : 7c
+# [MON] OUT  : 7c
+# [SB] PASS: expected 0x7c, got 0x7c
+# [MON] IN  : f0
+# [MON] OUT  : f0
+# [SB] PASS: expected 0xf0, got 0xf0
+# [MON] IN  : 44
+# [MON] OUT  : 44
+# [SB] PASS: expected 0x44, got 0x44
+# [MON] IN  : ef
+# [MON] OUT  : ef
+# [SB] PASS: expected 0xef, got 0xef
+# [MON] IN  : 78
+# [MON] OUT  : 78
+# [SB] PASS: expected 0x78, got 0x78
+# [MON] IN  : 9a
+# [MON] OUT  : 9a
+# [SB] PASS: expected 0x9a, got 0x9a
+# [MON] IN  : 05
+# [MON] OUT  : 05
+# [SB] PASS: expected 0x05, got 0x05
+# [MON] IN  : 0f
+# [MON] OUT  : 0f
+# [SB] PASS: expected 0x0f, got 0x0f
+# [MON] IN  : 00
+# [MON] OUT  : 00
+# [SB] PASS: expected 0x00, got 0x00
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : 24
+# [MON] OUT  : 24
+# [SB] PASS: expected 0x24, got 0x24
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : 24
+# [MON] OUT  : 24
+# [SB] PASS: expected 0x24, got 0x24
+# [MON] IN  : 5d
+# [MON] OUT  : 5d
+# [SB] PASS: expected 0x5d, got 0x5d
+# [MON] IN  : 86
+# [MON] OUT  : 86
+# [SB] PASS: expected 0x86, got 0x86
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : 0a
+# [MON] OUT  : 0a
+# [SB] PASS: expected 0x0a, got 0x0a
+# [MON] IN  : 8f
+# [MON] OUT  : 8f
+# [SB] PASS: expected 0x8f, got 0x8f
+# [MON] IN  : 80
+# [MON] OUT  : 80
+# [SB] PASS: expected 0x80, got 0x80
+# [MON] IN  : 94
+# [MON] OUT  : 94
+# [SB] PASS: expected 0x94, got 0x94
+# [MON] IN  : 86
+# [MON] OUT  : 86
+# [SB] PASS: expected 0x86, got 0x86
+# [MON] IN  : b7
+# [MON] OUT  : b7
+# [SB] PASS: expected 0xb7, got 0xb7
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : cb
+# [MON] OUT  : cb
+# [SB] PASS: expected 0xcb, got 0xcb
+# [MON] IN  : 42
+# [MON] OUT  : 42
+# [SB] PASS: expected 0x42, got 0x42
+# [MON] IN  : 01
+# [MON] OUT  : 01
+# [SB] PASS: expected 0x01, got 0x01
+# [MON] IN  : 2f
+# [MON] OUT  : 2f
+# [SB] PASS: expected 0x2f, got 0x2f
+# [MON] IN  : c8
+# [MON] OUT  : c8
+# [SB] PASS: expected 0xc8, got 0xc8
+# [MON] IN  : 6c
+# [MON] OUT  : 6c
+# [SB] PASS: expected 0x6c, got 0x6c
+# [MON] IN  : a5
+# [MON] OUT  : a5
+# [SB] PASS: expected 0xa5, got 0xa5
+# [MON] IN  : 9a
+# [MON] OUT  : 9a
+# [SB] PASS: expected 0x9a, got 0x9a
+# [MON] IN  : 00
+# [MON] OUT  : 00
+# [SB] PASS: expected 0x00, got 0x00
+# [MON] IN  : 66
+# [MON] OUT  : 66
+# [SB] PASS: expected 0x66, got 0x66
+# [MON] IN  : 13
+# [MON] OUT  : 13
+# [SB] PASS: expected 0x13, got 0x13
+# [MON] IN  : 20
+# [MON] OUT  : 20
+# [SB] PASS: expected 0x20, got 0x20
+# [MON] IN  : a9
+# [MON] OUT  : a9
+# [SB] PASS: expected 0xa9, got 0xa9
+# [MON] IN  : e4
+# [MON] OUT  : e4
+# [SB] PASS: expected 0xe4, got 0xe4
+# [MON] IN  : 65
+# [MON] OUT  : 65
+# [SB] PASS: expected 0x65, got 0x65
+# [MON] IN  : 00
+# [MON] OUT  : 00
+# [SB] PASS: expected 0x00, got 0x00
+# [MON] IN  : 00
+# [MON] OUT  : 00
+# [SB] PASS: expected 0x00, got 0x00
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : 94
+# [MON] OUT  : 94
+# [SB] PASS: expected 0x94, got 0x94
+# [MON] IN  : 21
+# [MON] OUT  : 21
+# [SB] PASS: expected 0x21, got 0x21
+# [MON] IN  : e4
+# [MON] OUT  : e4
+# [SB] PASS: expected 0xe4, got 0xe4
+# [MON] IN  : c1
+# [MON] OUT  : c1
+# [SB] PASS: expected 0xc1, got 0xc1
+# [MON] IN  : b2
+# [MON] OUT  : b2
+# [SB] PASS: expected 0xb2, got 0xb2
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : 0f
+# [MON] OUT  : 0f
+# [SB] PASS: expected 0x0f, got 0x0f
+# [MON] IN  : aa
+# [MON] OUT  : aa
+# [SB] PASS: expected 0xaa, got 0xaa
+# [MON] IN  : e8
+# [MON] OUT  : e8
+# [SB] PASS: expected 0xe8, got 0xe8
+# [MON] IN  : 1d
+# [MON] OUT  : 1d
+# [SB] PASS: expected 0x1d, got 0x1d
+# [MON] IN  : 7e
+# [MON] OUT  : 7e
+# [SB] PASS: expected 0x7e, got 0x7e
+# [MON] IN  : d1
+# [MON] OUT  : d1
+# [SB] PASS: expected 0xd1, got 0xd1
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : a5
+# [MON] OUT  : a5
+# [SB] PASS: expected 0xa5, got 0xa5
+# [MON] IN  : a2
+# [MON] OUT  : a2
+# [SB] PASS: expected 0xa2, got 0xa2
+# [MON] IN  : e3
+# [MON] OUT  : e3
+# [SB] PASS: expected 0xe3, got 0xe3
+# [MON] IN  : 82
+# [MON] OUT  : 82
+# [SB] PASS: expected 0x82, got 0x82
+# [MON] IN  : 18
+# [MON] OUT  : 18
+# [SB] PASS: expected 0x18, got 0x18
+# [MON] IN  : 9c
+# [MON] OUT  : 9c
+# [SB] PASS: expected 0x9c, got 0x9c
+# [MON] IN  : ff
+# [MON] OUT  : ff
+# [SB] PASS: expected 0xff, got 0xff
+# [MON] IN  : 49
+# [MON] OUT  : 49
+# [SB] PASS: expected 0x49, got 0x49
+# [MON] IN  : b8
+# [MON] OUT  : b8
+# [SB] PASS: expected 0xb8, got 0xb8
+# Transactions have finsished
+# [SB] passed=         76 , failed =           0
+# ** Note: $finish    : tb/top.sv(30)
+#    Time: 87094890 ns  Iteration: 1  Instance: /top
+# End time: 08:04:11 on Dec 19,2026, Elapsed time: 0:00:08
+# Errors: 0, Warnings: 0

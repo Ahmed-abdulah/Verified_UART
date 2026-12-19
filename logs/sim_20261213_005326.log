@@ -1,0 +1,33 @@
+Reading pref.tcl
+
+# 2021.1
+
+# vsim -c -do "run -all; quit" work.baud_generator_tb 
+# Start time: 00:53:33 on Dec 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.baud_generator_tb(fast)
+# run -all
+# tx_en pulse 1 at cycle 5209 (spacing 5209)
+# tx_en pulse 2 at cycle 10418 (spacing 5209)
+# tx_en pulse 3 at cycle 15627 (spacing 5209)
+# tx_en pulse 4 at cycle 20836 (spacing 5209)
+# PASS: rx_en every 326 cycles (63 pulses), tx_en every 5209 cycles (4 pulses)
+# ** Note: $finish    : tb/baud_generator_tb.v(126)
+#    Time: 417020 ns  Iteration: 1  Instance: /baud_generator_tb
+# End time: 00:53:38 on Dec 13,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0

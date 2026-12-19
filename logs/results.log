@@ -1,0 +1,51 @@
+Reading pref.tcl
+
+# 2021.1
+
+# vsim -c -do "run -all; quit -f" tb_rx 
+# Start time: 04:55:55 on Dec 16,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading work.tb_rx(fast)
+# run -all
+# === tb_rx : start ===
+# --- T01: power-up reset, idle line
+# --- T02: directed data patterns
+# --- T03: walking ones and walking zeros (bit order / every bit position)
+# --- T04: all 256 values, back-to-back (no idle between frames)
+# --- T05: random data, random idle gaps (0..40 ticks)
+# --- T06: different clk_en rates (including clk_en tied high)
+# --- T07: consumer / handshake behaviour
+# --- T08: start-bit glitches must be rejected, receiver must recover
+# --- T09: sampling-phase skew: start bit longer by 0..6 ticks
+# --- T10: resets
+# --- INFO probes: design choices / limits (not counted as errors)
+# INFO  15-tick low glitch on idle line (ideal: 0 bytes) -> 1 byte(s) delivered, last=ff
+# INFO  stop bit = 0, framing error (ideal: 0 bytes, or an error flag) -> 0 byte(s) delivered, last=ff
+# INFO  line held low for 30 bit times, a break (ideal: at most 1 byte) -> 0 byte(s) delivered, last=ff
+# INFO  start bit 16, data 16, stop bit 15 ticks (ok if next start follows) -> decoded correctly
+# INFO  stop bit only 8 ticks long, next frame immediately (ideal: 2 bytes) -> 2 byte(s) delivered, last=3c
+# INFO  start-bit skew +7 ticks -> decoded correctly
+# INFO  start-bit skew +8 ticks -> NOT decoded (1 byte(s), last=4a)
+# INFO  bit time 15 ticks (6.25 % fast tx) -> decoded correctly
+# INFO  bit time 17 ticks (6.25 % slow tx) -> NOT decoded (1 byte(s), last=25)
+# INFO  bit time 16 ticks (baseline) -> decoded correctly
+# === tb_rx : 604 frames sent, 604 bytes verified, 0 error(s) ===
+# RESULT: PASS
+# ** Note: $finish    : tb/rx_tb.v(507)
+#    Time: 4194716 ns  Iteration: 0  Instance: /tb_rx
+# End time: 04:56:01 on Dec 16,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0
